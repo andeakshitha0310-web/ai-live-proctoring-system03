@@ -1,0 +1,44 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #f4f4f4;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    text-align: center;
+    padding: 30px;
+}
+
+input {
+    padding: 10px;
+    width: 250px;
+    margin: 10px;
+}
+
+button {
+    padding: 12px 20px;
+    margin: 10px;
+    border: none;
+    background: blue;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.notification-box {
+    margin-top: 30px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: white;
+    margin: 10px auto;
+    padding: 12px;
+    width: 400px;
+    border-radius: 5px;
+}

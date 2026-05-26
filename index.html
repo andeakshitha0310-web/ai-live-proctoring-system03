@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Live Proctoring System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>AI Live Proctoring Examination System</h1>
+
+        <input type="text"
+               id="studentName"
+               placeholder="Enter Student Name">
+
+        <button onclick="joinExam()">
+            Join Exam
+        </button>
+
+        <button onclick="sendActivity()">
+            Send Activity Update
+        </button>
+
+        <div class="notification-box">
+
+            <h2>Realtime Notifications</h2>
+
+            <ul id="messages"></ul>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
